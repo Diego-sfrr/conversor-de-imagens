@@ -64,6 +64,10 @@ O app foi feito aplicando as 10 heurísticas de Nielsen, a lei de Fitts, a lei d
 | `Esc` | Cancelar a conversão |
 | `F1` | Ajuda |
 
+## Licença
+
+[MIT](LICENSE): pode usar, copiar, modificar e distribuir, mantendo o aviso de copyright.
+
 ---
 
 Feito por Diego · [github.com/Diego-sfrr](https://github.com/Diego-sfrr)
